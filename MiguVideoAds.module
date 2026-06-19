@@ -1,0 +1,20 @@
+#!name=咪咕视频去广告
+#!desc=网络层拦截咪咕视频广告与统计域名；不处理会员、版权、DRM 或付费内容。
+#!author=Codex
+#!homepage=https://github.com/songsongsongggg/loon-miguvideo-ads
+#!date = 2026-06-19 17:02:42
+
+[Rule]
+# 来源：anti-AD。仅保留咪咕视频相关域名，剔除无关的 congresomigueldelibes.es。
+DOMAIN-SUFFIX,clog.miguvideo.com,REJECT
+DOMAIN-SUFFIX,crystalapp.miguvideo.com,REJECT
+DOMAIN-SUFFIX,ggx01.miguvideo.com,REJECT
+DOMAIN-SUFFIX,ggx02.miguvideo.com,REJECT
+DOMAIN-SUFFIX,ggx03.miguvideo.com,REJECT
+DOMAIN-SUFFIX,ggx10.miguvideo.com,REJECT
+DOMAIN-SUFFIX,ggxwb.miguvideo.com,REJECT
+DOMAIN-SUFFIX,news-xzomigu.cc,REJECT
+
+# anti-AD 当前也包含 v.miguvideo.com。这个域名过于泛化，可能影响播放页、分享页或视频接口，默认不启用。
+# 如确认它只承担广告流量，再执行 ./scripts/update-miguvideo-plugin.sh --strict。
+# DOMAIN-SUFFIX,v.miguvideo.com,REJECT
