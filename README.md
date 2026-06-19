@@ -1,6 +1,6 @@
 # 咪咕视频 Loon 去广告插件
 
-当前目录提供一个可直接导入 Loon 的插件：
+这个仓库提供一个可直接导入 Loon 的插件：
 
 ```text
 MiguVideoAds.plugin
@@ -10,9 +10,19 @@ MiguVideoAds.plugin
 
 ## 使用方式
 
-把 `MiguVideoAds.plugin` 放到可访问的 raw URL 后，在 Loon 里添加插件订阅。
+在 Loon 里添加插件订阅 URL：
 
-本地调试时也可以先复制插件内容到 Loon 的本地插件入口；最终长期使用建议放到自己的 GitHub/Gist/静态文件服务，方便后续更新。
+```text
+https://raw.githubusercontent.com/songsongsongggg/loon-miguvideo-ads/main/MiguVideoAds.plugin
+```
+
+路径：
+
+```text
+配置 -> 插件 -> + -> 添加插件 URL
+```
+
+粘贴上面的 URL 后保存并启用。这个插件不需要开启 MITM，也不需要安装证书。
 
 ## 维护方式
 

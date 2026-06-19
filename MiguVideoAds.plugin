@@ -1,7 +1,7 @@
 #!name=咪咕视频去广告
 #!desc=网络层拦截咪咕视频广告与统计域名；不处理会员、版权、DRM 或付费内容。
 #!author=Codex
-#!homepage=https://github.com/privacy-protection-tools/anti-AD
+#!homepage=https://github.com/songsongsongggg/loon-miguvideo-ads
 #!date = 2026-06-19 16:34:15
 
 [Rule]

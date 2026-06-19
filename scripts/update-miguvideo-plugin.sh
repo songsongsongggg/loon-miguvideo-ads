@@ -37,7 +37,7 @@ NOW=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S')
     printf '%s\n' '#!name=咪咕视频去广告'
     printf '%s\n' '#!desc=网络层拦截咪咕视频广告与统计域名；不处理会员、版权、DRM 或付费内容。'
     printf '%s\n' '#!author=Codex'
-    printf '%s\n' '#!homepage=https://github.com/privacy-protection-tools/anti-AD'
+    printf '%s\n' '#!homepage=https://github.com/songsongsongggg/loon-miguvideo-ads'
     printf '%s\n' "#!date = $NOW"
     printf '\n%s\n' '[Rule]'
     printf '%s\n' '# 来源：anti-AD。仅保留咪咕视频相关域名，剔除无关的 congresomigueldelibes.es。'
